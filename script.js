@@ -1087,7 +1087,7 @@ function updateLoadingPhraseOnLanguageChange() {
 }
 
 /* ================= CONFIG ================= */
-const GEMINI_API_KEY = "DLcdVbGzpO-LDuViSlhiCi8QvdpISCQuWZLA5wv";
+const GEMINI_API_KEY = "BR.Bc8SO6LZKB7xtjgDAjhs_qurkEpRgfD889fCX-yqBTB2pGktKh";
 const OPENAI_API_KEY = "vn-surm-I1-EsdWxwVOCwhdtB-OP8c3hZwh8Zljwg_9l4A1Q1VcU8qGkn7mg9DvoeXhUHajBFZ76PGjCn3W3EoenIMyY4RZ0gEd7y_i4NboJjliZWetdJt4yOOOCQ1NtINS3XN6wxYEXJ2Sz4REn-AbYQOPz8giPpWBD";
 const GEMINI_MODEL = "gemini-3-pro-preview";
 const GEMINI_FLASH_MODEL = "gemini-3-flash-preview";
